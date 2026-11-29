@@ -14,178 +14,21 @@ W, H = A4
 CREAM = HexColor("#FFF8E7"); SURFACE = HexColor("#FFFEFA"); INK = HexColor("#4B3621"); INK_MUTED = HexColor("#8A6F52")
 TAN_DEEP = HexColor("#A66A1C"); HAIRLINE = HexColor("#D8C7A8")
 
-FONT_DIR = "/usr/share/fonts/truetype/nanum"
-reg_path = os.path.join(FONT_DIR, "NanumGothic.ttf")
-bold_path = os.path.join(FONT_DIR, "NanumGothicBold.ttf")
-italic_path = os.path.join(FONT_DIR, "NanumGothic.ttf")
+FONT_DIR = "/tmp/claude-0/-home-user-IcecreamTrend/8a41a373-ddb7-5f31-a1d8-6c07a2abadf9/scratchpad/fonts"
+reg_path = os.path.join(FONT_DIR, "NotoSansKR-Regular.ttf")
+bold_path = os.path.join(FONT_DIR, "NotoSansKR-Bold.ttf")
+italic_path = os.path.join(FONT_DIR, "NotoSansKR-Regular.ttf")
 pdfmetrics.registerFont(TTFont("KR", reg_path))
 pdfmetrics.registerFont(TTFont("KR-Bold", bold_path))
 pdfmetrics.registerFont(TTFont("KR-Italic", italic_path))
 kr_prop = fm.FontProperties(fname=reg_path)
 kr_bold_prop = fm.FontProperties(fname=bold_path)
 
-REPORT_DATE = "2026.11.22"
-REPORT_RANGE = "2026.11.16 - 11.22"
-OUT_PDF = "docs/reports/2026-11-22-ice-cream-trends.pdf"
-COUNTRIES = [ { 'key': 'kr',
-    'name': '한국',
-    'flavor': '딸기',
-    'soft': '#FCEAF0',
-    'mid': '#F6A9BE',
-    'deep': '#C85476',
-    'headline': '딸기·망고 터지는 편의점 아이스크림, 품절 대란 이어져',
-    'summary_paragraphs': [ "이번 주 한국 아이스크림 시장은 수능이 끝난 직후 분위기를 타고 배스킨라빈스가 주도했다. 11월 이달의 맛 '핑크스푼 "
-                            "비긴즈'(딸기·크림치즈)와 '민트 초콜릿칩'을 맞붙인 실시간 투표 '배라왕 시즌3'가 18일부터 사흘간 진행돼 투표자 "
-                            "전원에게 사이즈업 쿠폰을 증정했고, 앞서 11일 빼빼로데이에는 과자 브랜드 포키와 협업한 '초코포키해' 아이스크림과 케이크를 "
-                            '선보였다.',
-                            "SNS 쪽에서는 겉면이 과일 모양인 '프로피셔스 망고' 아이스크림이 망고·복숭아·레몬 세 가지 맛으로 GS25·CU 등 주요 "
-                            '편의점에 풀리며 품절 대란을 일으켰다. 개당 4900원으로 가격 부담 지적도 나왔지만 겉껍질이 깨지며 과즙이 터지는 체험형 '
-                            '소비가 MZ세대 사이에서 확산됐다. 한편 빙그레는 메로나의 멕시코 대형 유통망 소리아나 입점을 11월 중 추진하며 중남미 '
-                            '시장 확대에 나섰다.'],
-    'flavor_bars': [['딸기', 9], ['망고', 7], ['민트', 5], ['초코', 4], ['버터', 3]],
-    'pack_bars': [['콜라보 패키지', 8], ['미니컵', 6], ['과일형 포장', 5], ['파우치형', 4], ['패밀리 사이즈', 3]],
-    'content_bars': [['프로피셔스 망고 SNS 확산', 120], ['배라왕 시즌3 투표 화제', 60]],
-    'refs_intro': '이번 주 한국 리포트는 아래 4건의 기사를 참고해 작성되었습니다.',
-    'refs': [ { 'num': 1,
-                'title': "과즙이 팡팡 터진다…MZ 중심으로 품절 대란 일어난 '아이스크림'",
-                'note': "GS25·CU 등에 풀린 '프로피셔스 망고' 품절 현상을 다룬 기사.",
-                'kind': '뉴스',
-                'thumb_url': None},
-              { 'num': 2,
-                'title': '배스킨라빈스, K-스낵 콜라보 4종 재출시',
-                'note': '포키 등 과자 브랜드와의 콜라보 아이스크림 출시 소식.',
-                'kind': '신제품',
-                'thumb_url': None},
-              { 'num': 3,
-                'title': '배스킨라빈스 11월 이달의 맛 · 배라왕 시즌3',
-                'note': '핑크스푼 비긴즈 vs 민트초콜릿칩 투표 이벤트 기사.',
-                'kind': '광고',
-                'thumb_url': None},
-              { 'num': 4,
-                'title': "빙그레 '메로나', 멕시코 간다…'K-엑스포'서 결실",
-                'note': '메로나의 멕시코 소리아나 입점 추진 소식.',
-                'kind': '뉴스',
-                'thumb_url': None}]},
-  { 'key': 'us',
-    'name': '미국',
-    'flavor': '피스타치오',
-    'soft': '#EFF3DE',
-    'mid': '#B7CE8C',
-    'deep': '#7E9A4E',
-    'headline': "피스타치오 아이스크림과 '크루아상 챌린지'로 들썩이는 미국",
-    'summary_paragraphs': [ "이번 주 미국에서는 배스킨라빈스가 두바이 초콜릿 트렌드를 반영한 '피스타치오 초콜릿 바'를 11월의 맛으로 선정하며 가장 큰 "
-                            "화제를 모았다. 같은 기간 데어리퀸은 허쉬 미니키세스를 더한 '피넛버터 블라섬 블리자드'를 출시해 홀리데이 쿠키 콜렉션에 "
-                            "합류했고, 제니스 스플렌디드 아이스크림은 데이트 캐러멜 케이크를 품은 '스티키 토피 푸딩'을 겨울 시즌 한정으로 내놓았다. "
-                            '패스트캐주얼 아이스크림 샌드위치 브랜드 팻보이는 페퍼민트·진저브레드맛 신제품을 13개 주 일부 매장에 선보이며 연말 시즌 '
-                            "경쟁에 뛰어들었다. 콜드스톤 크리머리는 가을 한정 메뉴 '크럼 앤 겟 잇' 운영을 11월 17일로 마무리하며 다음 시즌을 "
-                            '준비하고 있다.',
-                            "SNS에서는 매그넘 아이스크림 바를 크루아상 속에 끼워 먹는 '크루아상 아이스크림' 챌린지가 올여름부터 이어져 최고 조회수 "
-                            '600만회를 넘기며 여전히 화제다. 매그넘 공식 계정도 "이번 여름의 발명품"이라는 댓글과 자체 튜토리얼 영상으로 트렌드에 '
-                            '합류해 140만회 이상의 조회수를 기록했다. 한편 아이스크림에 올리브오일을 뿌려 먹는 토핑법도 꾸준히 확산되는 중이다. 다만 '
-                            '이번 주만의 정확한 유튜브 급상승 순위나 구글트렌드 수치는 외부 공개 데이터로 확인이 어려워 근사치로만 다뤘다.'],
-    'flavor_bars': [['피스타치오', 13], ['캐러멜', 11], ['페퍼민트', 9], ['피넛버터', 8], ['초콜릿', 7]],
-    'pack_bars': [['아이스크림 샌드위치', 10], ['블리자드 컵', 9], ['파인트', 8], ['콘', 6], ['선데', 5]],
-    'content_bars': [['매그넘 크루아상 챌린지(최고 영상)', 600], ['매그넘 공식 튜토리얼', 140], ['크리에이터 영상(2위)', 90]],
-    'refs_intro': '이번 주 미국 리포트는 아래 해외 매체 7건을 참고해 작성되었습니다.',
-    'refs': [ { 'num': 1,
-                'title': 'Baskin-Robbins Debuts the Dubai Chocolate Collection',
-                'note': '두바이 초콜릿 트렌드를 반영한 11월의 맛 출시 소식.',
-                'kind': '신제품',
-                'thumb_url': None},
-              { 'num': 2,
-                'title': 'FatBoy Launches Peppermint & Gingerbread Sandwiches',
-                'note': '13개 주 한정 홀리데이 아이스크림 샌드위치 출시.',
-                'kind': '신제품',
-                'thumb_url': None},
-              { 'num': 3,
-                'title': "Jeni's Unveils New Seasonal Holiday Flavour",
-                'note': "겨울 한정 '스티키 토피 푸딩' 출시 기사.",
-                'kind': '신제품',
-                'thumb_url': None},
-              { 'num': 4,
-                'title': 'Dairy Queen Announces New Blizzard',
-                'note': '허쉬 협업 피넛버터 블라섬 블리자드 출시.',
-                'kind': '신제품',
-                'thumb_url': None},
-              { 'num': 5,
-                'title': "Cold Stone's 2026 Fall Flavors",
-                'note': '가을 한정 메뉴 종료 및 다음 시즌 전환 소식.',
-                'kind': '뉴스',
-                'thumb_url': None},
-              { 'num': 6,
-                'title': "Magnum's Ice Cream Croissant Hack Goes Viral",
-                'note': '크루아상 아이스크림 챌린지 바이럴 확산 기사.',
-                'kind': '바이럴',
-                'thumb_url': None},
-              { 'num': 7,
-                'title': "TikTok's Latest Obsession: Olive Oil on Ice Cream",
-                'note': '올리브오일 토핑 트렌드를 다룬 기사.',
-                'kind': 'SNS',
-                'thumb_url': None}]},
-  { 'key': 'jp',
-    'name': '일본',
-    'flavor': '말차',
-    'soft': '#E8F0DE',
-    'mid': '#A9C98B',
-    'deep': '#5B7F3A',
-    'headline': '세븐일레븐·하겐다즈 말차 콜라보로 가을 아이스 격전 돌입한 일본',
-    'summary_paragraphs': [ "이번 주 일본에서는 세븐일레븐이 롯데와 협업한 '생초코 아이스'와 호지차·팥을 결합한 '쇼차모나카'를 11월17일부터 한정 "
-                            "판매하며 가을 시즌 신제품 경쟁에 불을 지폈다. 오는 11월24일에는 세븐일레븐과 하겐다즈가 공동 개발한 '스페셜리테 재패네 "
-                            "말차 쇼콜라 타르트'가 출시될 예정으로, 찻잎 함량을 늘린 말차 아이스에 라즈베리 소스와 타르트 쿠키를 더한 것이 특징이다. "
-                            '두 브랜드 모두 모나카·최중 형태의 전통 패키징을 앞세워 가을 분위기를 강조하고 있다.',
-                            "배스킨라빈스 일본은 이달 초 버터스카치와 토피를 결합한 한정 플레이버를 선보였고, 아카기유업은 9년 만에 '가리코짱' 시리즈 "
-                            '신작으로 밤(몽블랑) 맛을 내세워 화제를 모았다. SNS에서는 거대 아이스크림을 활용한 챌린지 형식의 쇼트 영상이 꾸준히 '
-                            '조회수를 모으는 추세이며, 올해도 모나카·호지차·말차 계열이 가을 맛 키워드 상위권을 차지하고 있다.'],
-    'flavor_bars': [['말차', 14], ['초코', 11], ['호지차', 9], ['밤', 6], ['버터스카치', 5]],
-    'pack_bars': [['모나카', 10], ['컵', 9], ['한정판 패키지', 7], ['바', 5], ['콜라보 패키지', 4]],
-    'content_bars': [['아이스 슈트 챌린지', 28], ['아이스캐치 챌린지', 5]],
-    'refs_intro': '이번 주 일본 리포트는 아래 7건의 기사·자료를 참고해 작성되었습니다.',
-    'refs': [ { 'num': 1,
-                'title': '세븐일레븐, 생초코·호지차모나카 신작 2종 발표',
-                'note': '11월17일 한정 출시된 생초코 아이스·쇼차모나카 소개.',
-                'kind': '신제품',
-                'thumb_url': None},
-              { 'num': 2,
-                'title': '하겐다즈X세븐일레븐 말차 쇼콜라 타르트 발표',
-                'note': '11월24일 출시 예정인 공동개발 신제품 소개.',
-                'kind': '신제품',
-                'thumb_url': None},
-              { 'num': 3,
-                'title': "서티원 11월 플레이버 '로열 버터스카치 앤 토피'",
-                'note': '배스킨라빈스 일본의 11월 한정 신메뉴 소식.',
-                'kind': '신제품',
-                'thumb_url': None},
-              { 'num': 4,
-                'title': '편의점 겨울 신작 아이스 특집',
-                'note': '세븐·로손·훼미리마트 겨울 아이스 라인업 특집.',
-                'kind': '뉴스',
-                'thumb_url': None},
-              { 'num': 5,
-                'title': '아이스 슈트 챌린지 쇼트 영상',
-                'note': '초대형 아이스크림 챌린지 쇼츠 영상.',
-                'kind': '바이럴',
-                'thumb_url': 'https://img.youtube.com/vi/keKkiuH4w1M/hqdefault.jpg'},
-              { 'num': 6,
-                'title': "가리가리군 '가쓴토미캉' CM 분석",
-                'note': '아카기유업의 올해 광고 캠페인 회고 기사.',
-                'kind': '광고',
-                'thumb_url': None},
-              { 'num': 7,
-                'title': '편의점 아이스 카테고리 뉴스 모음',
-                'note': '편의점 아이스크림 신제품을 다룬 업계 뉴스 모음.',
-                'kind': '뉴스',
-                'thumb_url': None}]}]
-OVERVIEW = { 'highlights': [ ('#C85476', "한국, 과즙 터지는 '프로피셔스 망고' 아이스크림이 SNS發 품절 대란을 일으키다"),
-                  ('#7E9A4E', '미국, 배스킨라빈스가 두바이 초콜릿 영감 피스타치오 바를 11월의 맛으로 선정'),
-                  ('#5B7F3A', '일본, 세븐일레븐과 하겐다즈가 공동 개발한 말차 쇼콜라 타르트를 11월24일 출시 예정')],
-  'table_rows': [ ('한국', '딸기', '1', '1', '딸기, 망고, 민트', '#FCEAF0'),
-                  ('미국', '피스타치오', '4', '1', '피스타치오, 캐러멜, 페퍼민트', '#EFF3DE'),
-                  ('일본', '말차', '5', '1', '말차, 초코, 호지차', '#E8F0DE')],
-  'analysis': '이번 주 세 시장 모두 가을에서 겨울로 넘어가는 시즌 전환기 신제품 경쟁이 두드러졌다. 한국은 배스킨라빈스·빙그레 등 기존 강자보다 체험형 SNS '
-              "아이템인 '프로피셔스 망고'가 더 큰 화제를 모으며 바이럴 콘텐츠의 영향력을 재확인시켰다. 미국은 홀리데이 시즌을 앞두고 데어리퀸·제니스·팻보이 등 "
-              "복수 브랜드가 동시다발적으로 신제품을 쏟아내는 한편, '크루아상 아이스크림' 챌린지 같은 레시피형 바이럴이 꾸준히 생명력을 이어가는 모습을 보였다. "
-              '일본은 세븐일레븐을 축으로 한 편의점·브랜드 콜라보(롯데, 하겐다즈)가 집중되며 말차·호지차 등 전통 찻잎 풍미가 다시 강세를 보였다. 전체적으로 '
-              '브랜드 모니터링에서는 배스킨라빈스가 세 시장에서 고르게 언급되며 이번 주 가장 활발한 글로벌 브랜드로 나타났다.'}
+REPORT_DATE = "2026.11.29"
+REPORT_RANGE = "2026.11.23 - 11.29"
+OUT_PDF = "docs/reports/2026-11-29-ice-cream-trends.pdf"
+COUNTRIES = [ ]
+OVERVIEW = { }
 
 os.makedirs(os.path.dirname(OUT_PDF), exist_ok=True)
 c = canvas.Canvas(OUT_PDF, pagesize=A4)
