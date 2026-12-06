@@ -1,8 +1,3 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Il Dolce Scoop</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -228,8 +223,7 @@
     .brand-grid { grid-template-columns: 1fr; }
   }
 </style>
-</head>
-<body>
+
 <div class="topbar">
   <div class="lang-wrap" id="langWrap">
     <button class="lang-btn" id="langBtn" type="button" aria-haspopup="listbox" aria-expanded="false">
@@ -277,7 +271,7 @@
     <div class="past-reports" id="pastReports"></div>
     <div class="pdf-band">
       <div class="pdf-band-text"><strong id="tPdfStrong">이번 주 전체 리포트</strong><span id="tPdfSpan">차트·통계·참고자료까지 담긴 PDF로 받아보세요</span></div>
-      <a class="cta" id="tPdfCta" href="../reports/2026-11-29-ice-cream-trends.pdf">최신 PDF 받기 ↓</a>
+      <a class="cta" id="tPdfCta" href="../reports/2026-12-06-ice-cream-trends.pdf">최신 PDF 받기 ↓</a>
     </div>
     <div class="methodology">
       <h3 id="tMethodTitle">이 리포트는 어떻게 만들어지나요</h3>
@@ -331,67 +325,59 @@
   var countries = {
   "kr": {
     "name": "한국",
-    "emoji": "🧈",
-    "flavorKo": "버터",
+    "emoji": "🍫",
+    "flavorKo": "초코",
     "headline": {
-      "ko": "배스킨라빈스 겨울 라인업과 '투게더 젤라또 챌린지' 화제",
-      "en": "Baskin Robbins' Winter Lineup and 'Together Gelato Challenge' Go Viral",
-      "ja": "バスキン・ロビンスの冬ラインナップと「トゥゲザー・ジェラート」が話題"
+      "ko": "배스킨라빈스 '길리안 헤이즐넛 프랄린'로 초콜릿 디저트 확대",
+      "en": "Baskin Robbins Expands Chocolate Desserts With 'Guylian Hazelnut Praline'",
+      "ja": "バスキン・ロビンス、ジリアンとのコラボでチョコ系デザートを拡大"
     },
     "summary": {
-      "ko": "배스킨라빈스가 11월 이달의 맛 '골든 프랄린 버터'와 크리스마스 '홀리데이 판타지' 케이크, 영국 브랜드 헌터와 협업한 겨울 굿즈를 잇달아 공개하며 연말 마케팅에 속도를 냈다. 빙그레 '투게더'를 오래 저어 젤라또 질감으로 바꾸는 챌린지가 SNS에서 퍼졌고, 한화의 프리미엄 브랜드 벤슨도 크리스마스 신제품 케이크를 선보였다.",
-      "en": "Baskin Robbins ramped up its year-end push with November's flavor of the month 'Golden Praline Butter,' a 'Holiday Fantasy' Christmas cake lineup, and winter goods made with UK brand Hunter. A social-media challenge that turns Binggrae's Together bar into a gelato-like texture by stirring it spread widely, while Hanwha's premium brand Benson unveiled new Christmas cakes.",
-      "ja": "バスキン・ロビンスは11月の月間フレーバー「ゴールデンプラリンバター」とクリスマス「ホリデーファンタジー」ケーキ、英ブランド「ハンター」とのコラボ冬グッズを相次いで発表し、年末マーケティングを加速させた。ビングレ「トゥゲザー」をかき混ぜてジェラート風にする動画がSNSで拡散し、ハンファのプレミアムブランド「ベンソン」もクリスマス新作ケーキを披露した。"
+      "ko": "이번 주 한국 아이스크림 시장은 배스킨라빈스가 벨기에 초콜릿 브랜드 길리안과 협업한 12월 이달의 맛 '헤이즐넛 프랄린'을 중심으로 움직였다. 헤이즐넛 프랄린 초콜릿 아이스크림에 초코퍼지 리본과 초콜릿 코팅 헤이즐넛을 더했으며, 같은 라인으로 케이크·쉐이크·마카롱 아이스크림 2종도 함께 출시됐다. 빙그레는 12월 1일부로 요플레·투게더 등 일부 유제품 출고가를 올렸지만 바나나맛우유·메로나·더위사냥·부라보콘 등 막대·콘형 아이스크림은 인상 대상에서 제외했다.",
+      "en": "This week, Korea's ice cream scene centered on Baskin Robbins' December flavor of the month, 'Hazelnut Praline,' made with Belgian chocolate brand Guylian — a hazelnut praline chocolate ice cream finished with a chocolate fudge ribbon and chocolate-coated hazelnuts, alongside a matching cake, shake, and two macaron ice creams. Binggrae raised wholesale prices on some dairy items like Yoplait and Together starting December 1, but kept stick and cone ice creams such as Banana Flavored Milk, Melona, and Buravo Cone exempt.",
+      "ja": "今週の韓国アイスクリーム市場は、バスキン・ロビンスがベルギーのチョコレートブランド「ジリアン」とコラボした12月の月間フレーバー「ヘーゼルナッツプラリネ」を中心に動いた。ヘーゼルナッツプラリネチョコアイスにチョコファッジリボンとチョココーティングヘーゼルナッツを添え、ケーキ・シェイク・マカロンアイス2種も同時発売された。ビングレは12月1日からヨプレ・トゥゲザーなど一部乳製品の出荷価格を上げたが、バナナ味牛乳・メロナ・ブラボコーンなどの棒・コーン型アイスは値上げ対象から外した。"
     },
     "bars": [
       [
-        "버터/프랄린",
-        8
-      ],
-      [
-        "초콜릿",
-        7
-      ],
-      [
-        "바닐라",
-        6
-      ],
-      [
-        "밀크",
+        "초코",
         5
       ],
       [
-        "카라멜",
-        4
+        "바닐라",
+        3
+      ],
+      [
+        "멜론",
+        2
+      ],
+      [
+        "샤인머스캣",
+        2
+      ],
+      [
+        "딸기",
+        1
       ]
     ],
-    "heroSvg": "<svg viewBox=\"0 0 680 380\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\" style=\"width:100%;height:100%;display:block;\">\n  <defs><linearGradient id=\"pop-kr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n    <stop offset=\"0%\" stop-color=\"#F3E3D8\"/><stop offset=\"55%\" stop-color=\"#D9A26B\"/><stop offset=\"100%\" stop-color=\"#A66A1C\"/>\n  </linearGradient></defs>\n  <rect width=\"680\" height=\"380\" fill=\"#F3E3D8\"/>\n  <polygon points=\"0,0 430,0 250,380 0,380\" fill=\"#D9A26B\"/>\n  <text x=\"60\" y=\"330\" font-family=\"Georgia, serif\" font-weight=\"700\" font-style=\"italic\" font-size=\"150\" fill=\"#A66A1C\" opacity=\"0.22\" transform=\"rotate(-90 60 330)\">BUTTER</text>\n  <ellipse cx=\"430\" cy=\"322\" rx=\"120\" ry=\"16\" fill=\"#000\" opacity=\"0.10\"/>\n  <rect x=\"418\" y=\"120\" width=\"14\" height=\"90\" rx=\"6\" fill=\"#E4C078\" transform=\"rotate(8 425 165)\"/>\n  <path d=\"M370 150 Q425 110 480 150 L472 270 Q425 300 378 270 Z\" fill=\"url(#pop-kr)\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"405\" cy=\"190\" r=\"5\" fill=\"#A66A1C\" opacity=\"0.7\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"440\" cy=\"230\" r=\"4\" fill=\"#A66A1C\" opacity=\"0.6\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"415\" cy=\"245\" r=\"3.5\" fill=\"#A66A1C\" opacity=\"0.6\" transform=\"rotate(8 425 200)\"/>\n  <path d=\"M470 265 q10 20 -4 34\" stroke=\"#A66A1C\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.5\"/>\n</svg>"
+    "heroSvg": "<svg viewBox=\"0 0 680 380\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\" style=\"width:100%;height:100%;display:block;\">\n  <defs><linearGradient id=\"pop-kr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n    <stop offset=\"0%\" stop-color=\"#EFDDD0\"/><stop offset=\"55%\" stop-color=\"#C89173\"/><stop offset=\"100%\" stop-color=\"#6B4226\"/>\n  </linearGradient></defs>\n  <rect width=\"680\" height=\"380\" fill=\"#EFDDD0\"/>\n  <polygon points=\"0,0 430,0 250,380 0,380\" fill=\"#C89173\"/>\n  <text x=\"60\" y=\"330\" font-family=\"Georgia, serif\" font-weight=\"700\" font-style=\"italic\" font-size=\"150\" fill=\"#6B4226\" opacity=\"0.22\" transform=\"rotate(-90 60 330)\">CHOCOLATE</text>\n  <ellipse cx=\"430\" cy=\"322\" rx=\"120\" ry=\"16\" fill=\"#000\" opacity=\"0.10\"/>\n  <rect x=\"418\" y=\"120\" width=\"14\" height=\"90\" rx=\"6\" fill=\"#E4C078\" transform=\"rotate(8 425 165)\"/>\n  <path d=\"M370 150 Q425 110 480 150 L472 270 Q425 300 378 270 Z\" fill=\"url(#pop-kr)\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"405\" cy=\"190\" r=\"5\" fill=\"#6B4226\" opacity=\"0.7\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"440\" cy=\"230\" r=\"4\" fill=\"#6B4226\" opacity=\"0.6\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"415\" cy=\"245\" r=\"3.5\" fill=\"#6B4226\" opacity=\"0.6\" transform=\"rotate(8 425 200)\"/>\n  <path d=\"M470 265 q10 20 -4 34\" stroke=\"#6B4226\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.5\"/>\n</svg>"
   },
   "us": {
     "name": "미국",
-    "emoji": "🍦",
-    "flavorKo": "피스타치오",
+    "emoji": "🍬",
+    "flavorKo": "페퍼민트",
     "headline": {
-      "ko": "배스킨라빈스 두바이초콜릿 피스타치오, 11월 미국 아이스크림 화제 1위",
-      "en": "Baskin Robbins' Dubai Chocolate Pistachio Tops US Ice Cream Buzz in November",
-      "ja": "バスキン・ロビンスのドバイチョコ・ピスタチオ、11月米アイス話題No.1"
+      "ko": "페퍼민트·생강빵 홀리데이 맛 대전, 크루아상 아이스크림도 여전히 열풍",
+      "en": "Peppermint and Gingerbread Lead Holiday Flavor Wars as Croissant Ice Cream Trend Lives On",
+      "ja": "ペパーミント・ジンジャーブレッドが席巻、クロワッサンアイスも依然ブーム"
     },
     "summary": {
-      "ko": "배스킨라빈스가 11월 이달의 맛으로 내놓은 두바이초콜릿 피스타치오 아이스크림이 미국 전역에서 큰 호응을 얻고 있다. 동시에 제니스·페이보이·데어리퀸 등이 추수감사절·연말 시즌 한정판을 쏟아내며 겨울 아이스크림 경쟁이 본격화됐다.",
-      "en": "Baskin Robbins' November flavor of the month, Dubai Chocolate Pistachio ice cream, is drawing strong response nationwide. At the same time, Jeni's, FatBoy, and Dairy Queen rolled out Thanksgiving and holiday limited editions, kicking winter ice cream competition into gear.",
-      "ja": "バスキン・ロビンスが11月の月間フレーバーとして発売した「ドバイチョコレート・ピスタチオ」アイスが全米で大きな反響を呼んでいる。同時にジェニーズ、ファットボーイ、デイリークイーンなどが感謝祭・年末限定商品を相次いで投入し、冬アイス競争が本格化した。"
+      "ko": "배스킨라빈스는 11월부터 시작한 홀리데이 '디저트 테이블' 컬렉션을 12월까지 이어가며 스파이스케이크·호박파이·슈가쿠키 아이스크림과 선데·쉐이크로 연말 시즌을 공략하고 있다. 데어리퀸은 2022년 처음 선보여 큰 인기를 끈 '프로스티드 슈가쿠키 블리자드'를 12월 블리자드 오브 더 먼스로 재출시했고, 콜드스톤 크리머리도 지난해 패턴을 따라 민트·생강빵 계열 홀리데이 메뉴를 준비 중인 것으로 보인다.",
+      "en": "Baskin Robbins is carrying its holiday 'Dessert Table' collection — spice cake, pumpkin pie, and sugar cookie ice creams plus matching sundaes and shakes — from November into December. Dairy Queen brought back its 'Frosted Sugar Cookie Blizzard,' a fan favorite first launched in 2022, as its December Blizzard of the Month, while Cold Stone Creamery appears set to follow last year's pattern with mint- and gingerbread-style holiday creations.",
+      "ja": "バスキン・ロビンスは11月から続くホリデー「デザートテーブル」コレクションを12月まで継続し、スパイスケーキ・パンプキンパイ・シュガークッキーアイスとサンデー・シェイクで年末商戦を仕掛けている。デイリークイーンは2022年初登場で人気を博した「フロステッドシュガークッキーブリザード」を12月のブリザード・オブ・ザ・マンスとして再登場させ、コールドストーン・クリーマリーも昨年と同様にミント・ジンジャーブレッド系のホリデー限定メニューを準備しているようだ。"
     },
     "bars": [
       [
-        "피스타치오(두바이초콜릿)",
-        16
-      ],
-      [
         "페퍼민트",
-        11
-      ],
-      [
-        "토피 푸딩",
         9
       ],
       [
@@ -399,46 +385,54 @@
         7
       ],
       [
-        "솔티드 버터",
+        "슈가쿠키",
         6
+      ],
+      [
+        "펌킨",
+        4
+      ],
+      [
+        "블랙라즈베리",
+        3
       ]
     ],
-    "heroSvg": "<svg viewBox=\"0 0 680 380\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\" style=\"width:100%;height:100%;display:block;\">\n  <defs><linearGradient id=\"pop-us\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n    <stop offset=\"0%\" stop-color=\"#EFF3DE\"/><stop offset=\"55%\" stop-color=\"#B7CE8C\"/><stop offset=\"100%\" stop-color=\"#7E9A4E\"/>\n  </linearGradient></defs>\n  <rect width=\"680\" height=\"380\" fill=\"#EFF3DE\"/>\n  <polygon points=\"0,0 430,0 250,380 0,380\" fill=\"#B7CE8C\"/>\n  <text x=\"60\" y=\"330\" font-family=\"Georgia, serif\" font-weight=\"700\" font-style=\"italic\" font-size=\"150\" fill=\"#7E9A4E\" opacity=\"0.22\" transform=\"rotate(-90 60 330)\">PISTACHIO</text>\n  <ellipse cx=\"430\" cy=\"322\" rx=\"120\" ry=\"16\" fill=\"#000\" opacity=\"0.10\"/>\n  <rect x=\"418\" y=\"120\" width=\"14\" height=\"90\" rx=\"6\" fill=\"#E4C078\" transform=\"rotate(8 425 165)\"/>\n  <path d=\"M370 150 Q425 110 480 150 L472 270 Q425 300 378 270 Z\" fill=\"url(#pop-us)\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"405\" cy=\"190\" r=\"5\" fill=\"#7E9A4E\" opacity=\"0.7\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"440\" cy=\"230\" r=\"4\" fill=\"#7E9A4E\" opacity=\"0.6\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"415\" cy=\"245\" r=\"3.5\" fill=\"#7E9A4E\" opacity=\"0.6\" transform=\"rotate(8 425 200)\"/>\n  <path d=\"M470 265 q10 20 -4 34\" stroke=\"#7E9A4E\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.5\"/>\n</svg>"
+    "heroSvg": "<svg viewBox=\"0 0 680 380\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\" style=\"width:100%;height:100%;display:block;\">\n  <defs><linearGradient id=\"pop-us\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n    <stop offset=\"0%\" stop-color=\"#F3E3D8\"/><stop offset=\"55%\" stop-color=\"#D9A26B\"/><stop offset=\"100%\" stop-color=\"#A66A1C\"/>\n  </linearGradient></defs>\n  <rect width=\"680\" height=\"380\" fill=\"#F3E3D8\"/>\n  <polygon points=\"0,0 430,0 250,380 0,380\" fill=\"#D9A26B\"/>\n  <text x=\"60\" y=\"330\" font-family=\"Georgia, serif\" font-weight=\"700\" font-style=\"italic\" font-size=\"150\" fill=\"#A66A1C\" opacity=\"0.22\" transform=\"rotate(-90 60 330)\">PEPPERMINT</text>\n  <ellipse cx=\"430\" cy=\"322\" rx=\"120\" ry=\"16\" fill=\"#000\" opacity=\"0.10\"/>\n  <rect x=\"418\" y=\"120\" width=\"14\" height=\"90\" rx=\"6\" fill=\"#E4C078\" transform=\"rotate(8 425 165)\"/>\n  <path d=\"M370 150 Q425 110 480 150 L472 270 Q425 300 378 270 Z\" fill=\"url(#pop-us)\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"405\" cy=\"190\" r=\"5\" fill=\"#A66A1C\" opacity=\"0.7\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"440\" cy=\"230\" r=\"4\" fill=\"#A66A1C\" opacity=\"0.6\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"415\" cy=\"245\" r=\"3.5\" fill=\"#A66A1C\" opacity=\"0.6\" transform=\"rotate(8 425 200)\"/>\n  <path d=\"M470 265 q10 20 -4 34\" stroke=\"#A66A1C\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.5\"/>\n</svg>"
   },
   "jp": {
     "name": "일본",
     "emoji": "🍫",
     "flavorKo": "초코",
     "headline": {
-      "ko": "일본, 피노 아몬드 품절 대란·하겐다즈 신작 초콜릿 러시",
-      "en": "Japan Sees Pino Almond Sellout Frenzy and Häagen-Dazs Chocolate Rush",
-      "ja": "日本、ピノ・アーモンド完売騒動とハーゲンダッツ新作チョコラッシュ"
+      "ko": "편의점 겨울 신상 러시, 초코·럼레이즌이 이끈 일본 아이스크림",
+      "en": "Konbini Winter New-Product Rush: Chocolate and Rum Raisin Lead Japan's Ice Cream Week",
+      "ja": "コンビニ冬の新作ラッシュ、チョコ・ラムレーズンが席巻"
     },
     "summary": {
-      "ko": "피노 전용 아몬드맛이 품절 대란을 일으키며 SNS를 뜨겁게 달궜고, 하겐다즈는 세븐일레븐 한정 말차 쇼콜라 타르트와 신규 케이크바 시리즈를 동시에 선보였다. 아카기유업은 9년 만에 가리코짱 신제품을 내놓으며 초콜릿과 밤 풍미가 이번 주 일본 아이스크림 시장을 주도했다.",
-      "en": "An almond-only edition of Pino triggered a sellout frenzy and lit up social media, while Häagen-Dazs rolled out both a 7-Eleven-exclusive matcha chocolate tart and a new cake-bar series. Akagi Nyugyo revived its Garigari-kun sister brand Garico-chan after nine years, as chocolate and chestnut flavors dominated Japan's ice cream scene this week.",
-      "ja": "ピノのアーモンド味だけを集めた限定版が完売騒動を起こしSNSを沸かせ、ハーゲンダッツはセブン‑イレブン限定の抹茶ショコラタルトと新ケーキバーシリーズを同時に発表した。赤城乳業は9年ぶりに「ガリコちゃん」の新作を投入し、チョコレートと栗の風味が今週の日本のアイス市場をけん引した。"
+      "ko": "12월 들어 일본 편의점 3사가 겨울 신상 아이스크림을 쏟아내고 있다. 세븐일레븐은 야식 파르페 전문점과 협업한 초코쿠키·딸기 아이스 2종, 한입 크기 '미니 가마쿠라'를 12월 1일 전국 출시했고, 12월 8일부터는 화이트초코 마카롱 아이스와 피스타치오·캐러멜 초코프레첼도 순차 발매한다. 패밀리마트는 약 4년 만에 복각한 바 아이스 '농밀 가토쇼콜라'와 커피 모나카, 럼레이즌 샌드아이스 등 한정판 3종을 12월 1일 출시했다.",
+      "en": "Since early December, Japan's three major convenience store chains have rolled out a wave of winter ice cream novelties. 7-Eleven launched two chocolate-cookie-and-strawberry items made with a late-night parfait specialist plus a bite-sized 'Mini Kamakura' nationwide on December 1, and will follow with a white-chocolate macaron ice cream and a pistachio-caramel chocolate-pretzel item starting December 8. FamilyMart brought back its bar ice cream 'Noumitsu Gateau Chocolat' for the first time in about four years, alongside a coffee monaka and a rum raisin sandwich ice cream, all launching December 1.",
+      "ja": "12月に入り、日本のコンビニ大手3社が冬の新作アイスを続々と発売している。セブン‑イレブンは夜食パフェ専門店とコラボしたチョコクッキー・いちごアイス2種とひとくちサイズの「ミニ鎌倉」を12月1日に全国発売し、12月8日からはホワイトチョコマカロンアイスやピスタチオ・キャラメルチョコプレッツェルも順次発売する。ファミリーマートは約4年ぶりに復刻したバーアイス「濃密ガトーショコラ」とコーヒーもなか、ラムレーズンサンドアイスの限定3品を12月1日に発売した。"
     },
     "bars": [
       [
         "초코",
-        9
+        5
       ],
       [
-        "밤",
-        6
-      ],
-      [
-        "아몬드",
-        6
-      ],
-      [
-        "호지차",
-        4
+        "럼레이즌",
+        2
       ],
       [
         "딸기",
-        4
+        1
+      ],
+      [
+        "피스타치오",
+        1
+      ],
+      [
+        "커피",
+        1
       ]
     ],
     "heroSvg": "<svg viewBox=\"0 0 680 380\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\" style=\"width:100%;height:100%;display:block;\">\n  <defs><linearGradient id=\"pop-jp\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n    <stop offset=\"0%\" stop-color=\"#EFDDD0\"/><stop offset=\"55%\" stop-color=\"#C89173\"/><stop offset=\"100%\" stop-color=\"#6B4226\"/>\n  </linearGradient></defs>\n  <rect width=\"680\" height=\"380\" fill=\"#EFDDD0\"/>\n  <polygon points=\"0,0 430,0 250,380 0,380\" fill=\"#C89173\"/>\n  <text x=\"60\" y=\"330\" font-family=\"Georgia, serif\" font-weight=\"700\" font-style=\"italic\" font-size=\"150\" fill=\"#6B4226\" opacity=\"0.22\" transform=\"rotate(-90 60 330)\">CHOCOLATE</text>\n  <ellipse cx=\"430\" cy=\"322\" rx=\"120\" ry=\"16\" fill=\"#000\" opacity=\"0.10\"/>\n  <rect x=\"418\" y=\"120\" width=\"14\" height=\"90\" rx=\"6\" fill=\"#E4C078\" transform=\"rotate(8 425 165)\"/>\n  <path d=\"M370 150 Q425 110 480 150 L472 270 Q425 300 378 270 Z\" fill=\"url(#pop-jp)\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"405\" cy=\"190\" r=\"5\" fill=\"#6B4226\" opacity=\"0.7\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"440\" cy=\"230\" r=\"4\" fill=\"#6B4226\" opacity=\"0.6\" transform=\"rotate(8 425 200)\"/>\n  <circle cx=\"415\" cy=\"245\" r=\"3.5\" fill=\"#6B4226\" opacity=\"0.6\" transform=\"rotate(8 425 200)\"/>\n  <path d=\"M470 265 q10 20 -4 34\" stroke=\"#6B4226\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.5\"/>\n</svg>"
@@ -448,331 +442,367 @@
   "kr": [
     {
       "kind": "신제품",
+      "emoji": "🍫",
       "brand": "배스킨라빈스",
       "title": {
-        "ko": "배스킨라빈스, 11월 이달의 맛 '골든 프랄린 버터' 공개",
-        "en": "Baskin Robbins Unveils November Flavor 'Golden Praline Butter'",
-        "ja": "バスキン・ロビンス、11月の月間フレーバー「ゴールデンプラリンバター」発表"
+        "ko": "배스킨라빈스, 길리안과 협업한 12월 이달의 맛 '헤이즐넛 프랄린' 출시",
+        "en": "Baskin Robbins Launches December Flavor 'Hazelnut Praline' With Guylian",
+        "ja": "バスキン・ロビンス、ジリアンとコラボした12月の月間フレーバー「ヘーゼルナッツプラリネ」発売"
       },
       "desc": {
-        "ko": "프랑스 이즈니 생메르 버터를 베이스로 프랄린 슈가 리본을 더한 프리미엄 아이스크림으로, 봉주르 빌리지 콘셉트의 언텁쇼에서 소개됐다.",
-        "en": "A premium ice cream built on French Isigny Sainte-Mère butter with a praline sugar ribbon, unveiled at a 'Bonjour Village'-themed tasting event.",
-        "ja": "フランス産イズニー・サント・メールバターをベースにプラリンシュガーリボンを加えたプレミアムアイスで、「ボンジュールヴィレッジ」コンセプトの試食会で披露された。"
+        "ko": "벨기에 초콜릿 브랜드 길리안과 손잡고 헤이즐넛 프랄린 초콜릿 아이스크림에 초코퍼지 리본을 더했으며, 케이크·쉐이크·마카롱 2종도 함께 선보였다.",
+        "en": "Made with Belgian chocolate brand Guylian, this hazelnut praline chocolate ice cream is finished with a chocolate fudge ribbon, alongside a matching cake, shake, and two macaron ice creams.",
+        "ja": "ベルギーのチョコブランド「ジリアン」とコラボし、ヘーゼルナッツプラリネチョコアイスにチョコファッジリボンを添えた。ケーキ・シェイク・マカロンアイス2種も同時展開する。"
       },
-      "url": "https://www.insight.co.kr/news/526815",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491829",
       "thumb": "",
-      "emoji": "🧈",
-      "meta": "11월 이달의 맛"
+      "meta": "2026.11.30"
     },
     {
-      "kind": "신제품",
-      "brand": "배스킨라빈스",
-      "title": {
-        "ko": "배스킨라빈스, 크리스마스 '홀리데이 판타지' 케이크 공개",
-        "en": "Baskin Robbins Reveals Christmas 'Holiday Fantasy' Cake Lineup",
-        "ja": "バスキン・ロビンス、クリスマス「ホリデーファンタジー」ケーキを発表"
-      },
-      "desc": {
-        "ko": "워크샵 by 배스킨라빈스에서 2026 크리스마스 캠페인 '홀리데이 판타지' 케이크 라인업을 선보였다.",
-        "en": "The brand showcased its 2026 Christmas campaign 'Holiday Fantasy' cake lineup at its Workshop by Baskin Robbins event.",
-        "ja": "「Workshop by バスキン・ロビンス」で2026年クリスマスキャンペーン「ホリデーファンタジー」のケーキラインナップを披露した。"
-      },
-      "url": "https://www.hankyung.com/article/202511242091g",
-      "thumb": "",
-      "emoji": "🎂",
-      "meta": "2026.11.24"
-    },
-    {
-      "kind": "광고",
-      "brand": "배스킨라빈스 · 헌터",
-      "title": {
-        "ko": "배스킨라빈스, 英 헌터와 협업한 크리스마스 겨울 굿즈 공개",
-        "en": "Baskin Robbins Launches Christmas Winter Goods With UK's Hunter",
-        "ja": "バスキン・ロビンス、英ハンターとのコラボクリスマス冬グッズを公開"
-      },
-      "desc": {
-        "ko": "슬리퍼, 이어머프, 패딩 블랭킷으로 구성된 겨울 굿즈 2종을 영국 브랜드 헌터와 협업해 선보이며 사전 예약을 진행했다.",
-        "en": "The chain opened pre-orders for two winter goods sets — slippers, ear muffs, and a padded blanket — made in collaboration with British brand Hunter.",
-        "ja": "スリッパ、イヤーマフ、キルティングブランケットで構成された冬グッズ2種を英ブランド「ハンター」とのコラボで発表し、事前予約を行った。"
-      },
-      "url": "https://www.hankyung.com/article/202511278777P",
-      "thumb": "",
-      "emoji": "🧣",
-      "meta": "2026.11.27"
-    },
-    {
-      "kind": "SNS",
+      "kind": "뉴스",
+      "emoji": "🥛",
       "brand": "빙그레",
       "title": {
-        "ko": "투게더를 저어 먹는 '젤라또 챌린지' SNS서 확산",
-        "en": "'Gelato Challenge' of Stirring Together Ice Cream Spreads on Social Media",
-        "ja": "「トゥゲザー」をかき混ぜる「ジェラートチャレンジ」がSNSで拡散"
+        "ko": "빙그레, 요플레·투게더 등 가격 조정…막대·콘 아이스크림은 제외",
+        "en": "Binggrae Adjusts Prices on Yoplait, Together, but Spares Stick and Cone Ice Creams",
+        "ja": "ビングレ、ヨプレ・トゥゲザーなど価格調整…棒・コーン型アイスは対象外"
       },
       "desc": {
-        "ko": "투게더를 수십 번 저어 꾸덕한 질감으로 바꾸는 영상이 SNS에서 퍼지자 빙그레가 젤라또 공정 원리로 설명을 내놓았다.",
-        "en": "As videos of stirring Together dozens of times into a dense, gelato-like texture went viral, Binggrae explained the effect using gelato-making science.",
-        "ja": "「トゥゲザー」を何十回もかき混ぜて濃厚な質感に変える動画がSNSで広まると、ビングレはジェラート製法の原理で説明を加えた。"
+        "ko": "12월 1일부로 일부 유제품 출고가를 올렸지만 바나나맛우유·메로나·더위사냥·부라보콘 등 대표 아이스크림은 인상 대상에서 빠졌다.",
+        "en": "Wholesale prices rose on some dairy items starting December 1, but flagship ice creams like Banana Flavored Milk, Melona, Deowisanyang, and Buravo Cone were left out of the increase.",
+        "ja": "12月1日から一部乳製品の出荷価格を上げたが、バナナ味牛乳・メロナ・ドウィサニャン・ブラボコーンなど代表的なアイスは値上げ対象から外れた。"
       },
-      "url": "https://www.insight.co.kr/news/512405",
+      "url": "https://economist.co.kr/article/view/ecn202612010044",
       "thumb": "",
-      "emoji": "🍨",
-      "meta": "SNS 화제"
+      "meta": "2026.12.01"
     },
     {
       "kind": "신제품",
-      "brand": "벤슨",
+      "emoji": "🍦",
+      "brand": "CU",
       "title": {
-        "ko": "벤슨, 크리스마스 신제품 케이크 '블루밍 저지밀크' 등 공개",
-        "en": "Benson Unveils Christmas Cakes Including 'Blooming Jersey Milk'",
-        "ja": "ベンソン、クリスマス新作ケーキ「ブルーミングジャージーミルク」など公開"
+        "ko": "CU, 나뚜루 바닐라아몬드바 등 겨울 아이스크림 1+1·2+1 행사",
+        "en": "CU Runs 1+1/2+1 Winter Ice Cream Deals Including Natuur Vanilla Almond Bar",
+        "ja": "CU、ナトゥルバニラアーモンドバーなど冬のアイス1+1・2+1キャンペーン"
       },
       "desc": {
-        "ko": "한화 프리미엄 아이스크림 브랜드 벤슨이 압구정 1호점에 크리스마스 장식을 하고 신제품 케이크 2종을 선보였다.",
-        "en": "Hanwha's premium ice cream brand Benson decorated its Apgujeong flagship store for Christmas and introduced two new cakes.",
-        "ja": "ハンファのプレミアムアイスクリームブランド「ベンソン」がアプグジョンの1号店をクリスマス装飾し、新作ケーキ2種を発表した。"
+        "ko": "바닐라아몬드바와 로열저지우유콘 등 다양한 아이스크림을 1+1·2+1 구성으로 선보였다.",
+        "en": "A range of items including the Vanilla Almond Bar and Royal Jersey Milk Cone are being sold in 1+1 and 2+1 bundles.",
+        "ja": "バニラアーモンドバーやロイヤルジャージーミルクコーンなど、様々なアイスを1+1・2+1セットで展開した。"
       },
-      "url": "https://www.insight.co.kr/news/530434",
+      "url": "https://pyony.com/brands/cu/202512/?page=13",
       "thumb": "",
-      "emoji": "🎄",
-      "meta": "2026.11.22"
+      "meta": "2026.12.01"
+    },
+    {
+      "kind": "신제품",
+      "emoji": "🍈",
+      "brand": "세븐일레븐",
+      "title": {
+        "ko": "세븐일레븐, 모리나가 샤인머스캣 아이스박스 2+1 행사 진행",
+        "en": "7-Eleven Runs 2+1 Deal on Morinaga Shine Muscat Ice Box",
+        "ja": "セブン‑イレブン、森永シャインマスカットアイスボックス2+1キャンペーン"
+      },
+      "desc": {
+        "ko": "샤인머스캣 맛 수입 아이스크림이 겨울 시즌 2+1 행사 상품으로 등록됐다.",
+        "en": "An imported shine-muscat-flavored ice cream was listed as a winter 2+1 promotional item.",
+        "ja": "シャインマスカット味の輸入アイスが冬季2+1キャンペーン商品として登録された。"
+      },
+      "url": "https://pyony.com/brands/seven/products/61097/",
+      "thumb": "",
+      "meta": "2026.12.01"
+    },
+    {
+      "kind": "바이럴",
+      "emoji": "🌶️",
+      "brand": "오뚜기",
+      "title": {
+        "ko": "올여름 SNS 강타한 '순후추콘', 겨울에도 꾸준한 재조회",
+        "en": "Summer's Viral 'Sunhuchu Cone' Still Racking Up Views Into Winter",
+        "ja": "夏のSNSヒット「スンフチュコーン」、冬も安定した再生数を維持"
+      },
+      "desc": {
+        "ko": "오뚜기가 SNS 바이럴 레시피를 제품화한 순후추콘 리뷰 쇼츠가 누적 109만 회 조회를 이어가고 있다.",
+        "en": "A review short for Ottogi's 'Sunhuchu Cone' — a product born from a viral social-media recipe — continues to rack up views, now past 1.09 million cumulative.",
+        "ja": "オットギがSNSバイラルレシピを商品化した「スンフチュコーン」のレビュー動画は累計109万回再生を記録し続けている。"
+      },
+      "url": "https://www.careet.net/953",
+      "thumb": "",
+      "meta": "2026.08 게시 · 재확산 중"
     }
   ],
   "us": [
     {
       "kind": "신제품",
+      "emoji": "🎄",
       "brand": "배스킨라빈스",
       "title": {
-        "ko": "배스킨라빈스, 11월 이달의 맛 '두바이초콜릿 피스타치오' 출시",
-        "en": "Baskin Robbins Launches November Flavor 'Dubai Chocolate Pistachio'",
-        "ja": "バスキン・ロビンス、11月の月間フレーバー「ドバイチョコ・ピスタチオ」発売"
+        "ko": "배스킨라빈스, 홀리데이 '디저트 테이블' 컬렉션으로 연말 시즌 공략",
+        "en": "Baskin Robbins Courts the Holidays With Its 'Dessert Table' Collection",
+        "ja": "バスキン・ロビンス、ホリデー「デザートテーブル」コレクションで年末商戦"
       },
       "desc": {
-        "ko": "피스타치오와 초콜릿 아이스크림에 피스타치오 조각과 초콜릿 크런치를 더한 신메뉴로, 두바이초콜릿 열풍을 반영한 선데·쉐이크도 함께 나왔다.",
-        "en": "A pistachio-and-chocolate ice cream studded with pistachio pieces and chocolate crunch, launched alongside matching sundaes and shakes inspired by the viral Dubai chocolate trend.",
-        "ja": "ピスタチオとチョコレートのアイスにピスタチオの粒とチョコクランチを加えた新商品で、バイラルな「ドバイチョコ」トレンドを反映したサンデー・シェイクも同時発売された。"
+        "ko": "스파이스케이크·호박파이·슈가쿠키 아이스크림과 선데·쉐이크로 구성된 홀리데이 한정 라인업을 11월부터 12월까지 선보이고 있다.",
+        "en": "A holiday-exclusive lineup of spice cake, pumpkin pie, and sugar cookie ice creams plus matching sundaes and shakes runs from November into December.",
+        "ja": "スパイスケーキ・パンプキンパイ・シュガークッキーアイスとサンデー・シェイクで構成されたホリデー限定ラインナップを11月から12月まで展開中だ。"
       },
-      "url": "https://stories.inspirebrands.com/baskin-robbins-debuts-the-dubai-chocolate-collection-and-brings-back-turkey-cake/",
+      "url": "https://www.qsrmagazine.com/uncategorized/baskin-robbins-unveils-new-dessert-table-collection/",
       "thumb": "",
-      "emoji": "🥜",
-      "meta": "2026.11 이달의 맛"
-    },
-    {
-      "kind": "광고",
-      "brand": "배스킨라빈스",
-      "title": {
-        "ko": "배스킨라빈스, 바이럴 두바이초콜릿 트렌드를 마케팅에 활용",
-        "en": "Baskin Robbins Leverages Viral Dubai Chocolate Trend in Marketing",
-        "ja": "バスキン・ロビンス、バイラルなドバイチョコトレンドをマーケティングに活用"
-      },
-      "desc": {
-        "ko": "업계 매체 QSR매거진은 배스킨라빈스가 SNS에서 유행한 두바이초콜릿 트렌드를 한정 메뉴로 빠르게 연결한 사례로 소개했다.",
-        "en": "Trade outlet QSR Magazine highlighted how Baskin Robbins quickly turned the social-media-driven Dubai chocolate craze into a limited-time menu.",
-        "ja": "業界誌QSRマガジンは、バスキン・ロビンスがSNSで流行したドバイチョコトレンドを素早く限定メニューに結び付けた事例として紹介した。"
-      },
-      "url": "https://www.qsrmagazine.com/news/baskin-robbins-taps-viral-dubai-chocolate-trend-with-limited-time-menu/",
-      "thumb": "",
-      "emoji": "📰",
-      "meta": "업계 보도"
+      "meta": "2026.12.01"
     },
     {
       "kind": "신제품",
-      "brand": "Jeni's",
-      "title": {
-        "ko": "제니스 스플렌디드, '스티키 토피 푸딩' 등 홀리데이 신제품 공개",
-        "en": "Jeni's Splendid Unveils Holiday Flavors Including 'Sticky Toffee Pudding'",
-        "ja": "ジェニーズ・スプレンディッド、「スティッキートフィープディング」など冬の新作を発表"
-      },
-      "desc": {
-        "ko": "바닐라·데이트 몰라시스 커스터드에 브라운슈거 케이크와 토피 소스를 더한 디저트형 아이스크림을 포함한 겨울 시즌 라인업을 11월 11일 선보였다.",
-        "en": "The brand debuted its winter lineup on November 11, including a dessert-style ice cream of vanilla-date molasses custard layered with brown sugar cake and toffee sauce.",
-        "ja": "バニラとデイツ・モラセスのカスタードにブラウンシュガーケーキとトフィーソースを加えたデザート系アイスを含む冬ラインナップを11月11日に発表した。"
-      },
-      "url": "https://www.foodbev.com/news/jeni-s-splendid-ice-creams-unveils-new-seasonal-holiday-flavour",
-      "thumb": "",
-      "emoji": "🍮",
-      "meta": "2026.11.11"
-    },
-    {
-      "kind": "신제품",
-      "brand": "FatBoy",
-      "title": {
-        "ko": "페이보이 아이스크림, 페퍼민트·진저브레드 홀리데이 샌드위치 출시",
-        "en": "FatBoy Ice Cream Launches Peppermint and Gingerbread Holiday Sandwiches",
-        "ja": "ファットボーイ・アイスクリーム、ペパーミント・ジンジャーブレッドの冬限定サンドを発売"
-      },
-      "desc": {
-        "ko": "한정판 페퍼민트·진저브레드 아이스크림 샌드위치를 6개입으로 선보이며 연말 시즌 냉동 간식 라인업을 확장했다.",
-        "en": "The brand expanded its holiday freezer-aisle lineup with limited-edition peppermint and gingerbread ice cream sandwiches sold in six-packs.",
-        "ja": "期間限定のペパーミント・ジンジャーブレッドアイスサンドを6個入りで発売し、年末向け冷凍スナックの陣容を広げた。"
-      },
-      "url": "https://www.foodbev.com/news/fatboy-ice-cream-launches-limited-edition-peppermint-and-gingerbread-sandwiches",
-      "thumb": "",
-      "emoji": "🥪",
-      "meta": "2026.11"
-    },
-    {
-      "kind": "신제품",
+      "emoji": "🍪",
       "brand": "Dairy Queen",
       "title": {
-        "ko": "데어리퀸, 홀리데이 블리자드 신메뉴와 인기 메뉴 복귀 발표",
-        "en": "Dairy Queen Debuts Holiday Blizzard Flavor and Brings Back Fan Favorite",
-        "ja": "デイリークイーン、冬限定ブリザードの新作とファン人気メニューの復活を発表"
+        "ko": "데어리퀸, 12월 블리자드 오브 더 먼스로 '프로스티드 슈가쿠키' 재출시",
+        "en": "Dairy Queen Brings Back 'Frosted Sugar Cookie' as December Blizzard of the Month",
+        "ja": "デイリークイーン、12月のブリザード・オブ・ザ・マンスに「フロステッドシュガークッキー」を再登場"
       },
       "desc": {
-        "ko": "연말 시즌 한정 블리자드 신메뉴를 출시하고 인기 메뉴를 함께 복귀시켜 홀리데이 프로모션을 시작했다.",
-        "en": "The chain launched a new holiday-exclusive Blizzard flavor and simultaneously revived a fan-favorite item to kick off its holiday promotion.",
-        "ja": "年末限定の新作ブリザードを発売し、同時にファン人気メニューを復活させてホリデープロモーションを開始した。"
+        "ko": "2022년 처음 선보여 큰 인기를 끌었던 메뉴를 홀리데이 시즌에 맞춰 다시 내놓았다.",
+        "en": "The fan favorite first launched in 2022 returns for the holiday season.",
+        "ja": "2022年に初登場し大人気となったメニューを、ホリデーシーズンに合わせて再登場させた。"
       },
-      "url": "https://www.aol.com/articles/dairy-queen-releasing-holiday-blizzard-220000572.html",
+      "url": "https://foxbusiness.com/lifestyle/dairy-queen-debuts-frosted-sugar-cookie-blizzard-brings-back-minty-favorite",
       "thumb": "",
-      "emoji": "🍧",
-      "meta": "2026.11 홀리데이"
+      "meta": "2026.12.01"
     },
     {
       "kind": "바이럴",
-      "brand": "",
+      "emoji": "🥐",
+      "brand": "Magnum",
       "title": {
-        "ko": "'버터 디핑 소프트서브' 틱톡 트렌드, 미국 전역 확산",
-        "en": "'Butter-Dipped Soft Serve' TikTok Trend Spreads Across the US",
-        "ja": "「バター・ディップ・ソフトクリーム」のTikTokトレンドが全米に拡散"
+        "ko": "따뜻한 크루아상에 아이스크림 바를 끼운 '크루아상 아이스크림' 챌린지 지속",
+        "en": "The 'Croissant Ice Cream' Hack — a Magnum Bar Tucked Into a Warm Croissant — Keeps Going Viral",
+        "ja": "温かいクロワッサンにアイスバーを挟む「クロワッサンアイス」チャレンジが継続中"
       },
       "desc": {
-        "ko": "소프트서브 콘을 녹인 버터에 담갔다가 소금을 뿌려 먹는 방식이 틱톡에서 화제를 모으며 여러 아이스크림 매장이 따라 만들고 있다.",
-        "en": "The trend of dipping a soft-serve cone in melted butter and sprinkling it with salt has gone viral on TikTok, with ice cream shops across the country recreating it.",
-        "ja": "ソフトクリームコーンを溶かしたバターに浸し塩を振りかける食べ方がTikTokで話題となり、各地のアイスクリーム店がそれを再現している。"
+        "ko": "지난여름 시작된 매그넘 바 챌린지가 연말까지 SNS에서 꾸준히 화제를 모으고 있다.",
+        "en": "The Magnum-bar hack that started last summer is still drawing steady buzz on social media into the winter.",
+        "ja": "昨夏に始まったマグナムバーのハックが年末まで続けてSNSで話題を集めている。"
+      },
+      "url": "https://www.thegrocer.co.uk/news/magnums-ice-cream-croissant-hack-goes-viral/722941.article",
+      "thumb": "",
+      "meta": "2026 여름~현재"
+    },
+    {
+      "kind": "SNS",
+      "emoji": "🧈",
+      "brand": "",
+      "title": {
+        "ko": "아이스크림을 버터에 찍어 먹는 '버터 디핑' 트렌드 확산",
+        "en": "The 'Butter-Dipped Ice Cream' Trend Keeps Spreading on Social Media",
+        "ja": "アイスをバターに付けて食べる「バターディッピング」トレンドが拡散"
+      },
+      "desc": {
+        "ko": "이색 먹방 조합이 SNS에서 꾸준히 공유되며 화제를 이어가고 있다.",
+        "en": "The unusual food combo keeps getting shared and talked about on social platforms.",
+        "ja": "異色の食べ方の組み合わせがSNSで継続的にシェアされ話題となっている。"
       },
       "url": "https://www.aol.com/lifestyle/people-dipping-ice-cream-salted-151610361.html",
       "thumb": "",
-      "emoji": "🧈",
-      "meta": "SNS 화제"
+      "meta": "2025년 말~현재"
+    },
+    {
+      "kind": "신제품",
+      "emoji": "☕",
+      "brand": "Ben & Jerry's",
+      "title": {
+        "ko": "벤앤제리스, 커피 캐러멜 베이스 '허니그레이엄 라떼' 한정판 출시",
+        "en": "Ben & Jerry's Launches Limited-Batch 'Honey Graham Latte'",
+        "ja": "ベン&ジェリーズ、コーヒーキャラメルベースの「ハニーグラハムラテ」限定発売"
+      },
+      "desc": {
+        "ko": "커피 캐러멜 아이스크림에 허니그레이엄 스월을 더한 리미티드 배치 신제품이다.",
+        "en": "A limited-batch flavor built on coffee caramel ice cream swirled with honey graham.",
+        "ja": "コーヒーキャラメルアイスにハニーグラハムスワールを加えた限定バッチの新フレーバーだ。"
+      },
+      "url": "https://www.foodbev.com/news/ben-jerry-s-unveils-honey-graham-latte-as-limited-batch-innovation",
+      "thumb": "",
+      "meta": "2026.11.29"
+    },
+    {
+      "kind": "뉴스",
+      "emoji": "🍇",
+      "brand": "Ben & Jerry's",
+      "title": {
+        "ko": "벤앤제리스, 블랙라즈베리 맛 한정판 '라즈업' 공개",
+        "en": "Ben & Jerry's Unveils Black-Raspberry Limited Flavor 'Raz Up'",
+        "ja": "ベン&ジェリーズ、ブラックラズベリー味の限定フレーバー「ラズアップ」を発表"
+      },
+      "desc": {
+        "ko": "캠페인과 연계한 블랙라즈베리 한정판으로 브랜드 화제성을 이어갔다.",
+        "en": "The campaign-tied black raspberry limited flavor kept the brand's buzz going.",
+        "ja": "キャンペーンと連動したブラックラズベリー限定フレーバーで、ブランドの話題性を継続させた。"
+      },
+      "url": "https://www.multivu.com/benandjerrys/9380452-en-ben-and-jerrys-new-limited-batch-honey-graham-latte-flavor",
+      "thumb": "",
+      "meta": "2026.11.29"
+    },
+    {
+      "kind": "뉴스",
+      "emoji": "🍬",
+      "brand": "Cold Stone Creamery",
+      "title": {
+        "ko": "콜드스톤 크리머리, 지난해 패턴 따라 민트·생강빵 홀리데이 메뉴 예고",
+        "en": "Cold Stone Creamery Expected to Echo Last Year With Mint and Gingerbread Holiday Menu",
+        "ja": "コールドストーン・クリーマリー、昨年同様にミント・ジンジャーブレッド系ホリデーメニューを予告"
+      },
+      "desc": {
+        "ko": "지난해엔 스모어 무스트랙스·프로스티드 진저브레드 조합이 인기를 끌었다.",
+        "en": "Last year's S'mores MOOsetracks and Frosted Gingerbread combo was a hit.",
+        "ja": "昨年はスモア・ムーストラックスとフロステッドジンジャーブレッドの組み合わせが人気を集めた。"
+      },
+      "url": "https://www.aol.com/articles/cold-stone-creamery-holiday-flavors-212130940.html",
+      "thumb": "",
+      "meta": "2025년 패턴 참고"
     }
   ],
   "jp": [
     {
       "kind": "신제품",
-      "brand": "세븐일레븐 · 하겐다즈",
+      "emoji": "🍫",
+      "brand": "세븐일레븐",
       "title": {
-        "ko": "세븐일레븐 한정 하겐다즈 '말차 쇼콜라 타르트' 출시",
-        "en": "Häagen-Dazs x 7-Eleven 'Matcha Chocolat Tart' Launches as Exclusive",
-        "ja": "セブン‑イレブン限定ハーゲンダッツ「抹茶ショコラタルト」発売"
+        "ko": "세븐일레븐, 야식 전문점과 협업한 초코쿠키·딸기 아이스 출시",
+        "en": "7-Eleven Launches Chocolate-Cookie and Strawberry Ice Creams With Late-Night Parfait Specialist",
+        "ja": "セブン‑イレブン、夜食パフェ専門店とコラボしたチョコクッキー・いちごアイスを発売"
       },
       "desc": {
-        "ko": "하겐다즈와 세븐일레븐이 공동 개발한 겨울 한정판으로, 말차 아이스에 하트 무늬를 새긴 것이 특징이다. 가격은 475엔(세금 포함)이며 11월 24일부터 순차 판매된다.",
-        "en": "A winter-exclusive item co-developed by Häagen-Dazs and 7-Eleven, featuring a heart pattern pressed into matcha ice cream. It is priced at 475 yen (tax included) and rolled out in stages starting November 24.",
-        "ja": "ハーゲンダッツとセブン‑イレブンが共同開発した冬季限定品で、抹茶アイスにハート柄を施したのが特徴。価格は475円(税込)で11月24日より順次発売される。"
+        "ko": "'21시에 아이스'와 손잡은 428엔대 협업 아이스 2종이 12월 1일 전국에 풀렸다.",
+        "en": "Two collaboration ice creams around 428 yen, made with late-night parfait chain '21-ji ni Ice,' rolled out nationwide on December 1.",
+        "ja": "「21時にアイス」とコラボした428円台のアイス2種が12月1日に全国発売された。"
       },
-      "url": "https://report.iko-yo.net/articles/35783",
+      "url": "https://bestcalendar.jp/press/168441",
       "thumb": "",
-      "emoji": "🍵",
-      "meta": "11월 24일 발매"
+      "meta": "2026.12.01"
+    },
+    {
+      "kind": "신제품",
+      "emoji": "🍡",
+      "brand": "세븐일레븐",
+      "title": {
+        "ko": "세븐일레븐, 한입 크기 겨울 디저트 '미니 가마쿠라' 출시",
+        "en": "7-Eleven Launches Bite-Sized Winter Dessert 'Mini Kamakura'",
+        "ja": "セブン‑イレブン、ひとくちサイズの冬デザート「ミニ鎌倉」を発売"
+      },
+      "desc": {
+        "ko": "480엔짜리 식사대용 미니 디저트 아이스가 12월 1일부터 전국 판매됐다.",
+        "en": "A 480-yen meal-replacement mini dessert ice cream went on sale nationwide starting December 1.",
+        "ja": "480円の食事代わりミニデザートアイスが12月1日から全国で販売された。"
+      },
+      "url": "https://bestcalendar.jp/press/167732",
+      "thumb": "",
+      "meta": "2026.12.01"
+    },
+    {
+      "kind": "신제품",
+      "emoji": "🥨",
+      "brand": "세븐일레븐",
+      "title": {
+        "ko": "세븐일레븐, 화이트초코 마카롱·초코프레첼 아이스 잇달아 공개",
+        "en": "7-Eleven Rolls Out White-Chocolate Macaron and Choco-Pretzel Ice Creams",
+        "ja": "セブン‑イレブン、ホワイトチョコマカロン・チョコプレッツェルアイスを相次ぎ発表"
+      },
+      "desc": {
+        "ko": "298엔대 마카롱형과 짠단맛 초코프레첼 아이스가 12월 8일부터 순차 출시된다.",
+        "en": "A roughly 298-yen macaron-shaped item and a sweet-and-salty chocolate-pretzel ice cream launch in stages from December 8.",
+        "ja": "298円台のマカロン形と甘辛いチョコプレッツェルアイスが12月8日から順次発売される。"
+      },
+      "url": "https://gourmet.watch.impress.co.jp/docs/news/2161030.html",
+      "thumb": "",
+      "meta": "2026.12.08"
+    },
+    {
+      "kind": "신제품",
+      "emoji": "🍪",
+      "brand": "패밀리마트",
+      "title": {
+        "ko": "패밀리마트, 4년 만에 복각한 바 아이스 '농밀 가토쇼콜라' 출시",
+        "en": "FamilyMart Revives Bar Ice Cream 'Noumitsu Gateau Chocolat' After Four Years",
+        "ja": "ファミリーマート、4年ぶりに復刻したバーアイス「濃密ガトーショコラ」を発売"
+      },
+      "desc": {
+        "ko": "코코아 쿠키와 생초콜릿 소스를 더한 258엔 한정판 바 아이스가 12월 1일 발매됐다.",
+        "en": "A 258-yen limited bar ice cream with cocoa cookie pieces and raw-chocolate sauce went on sale December 1.",
+        "ja": "ココアクッキーと生チョコソースを加えた258円の限定バーアイスが12月1日に発売された。"
+      },
+      "url": "https://www.family.co.jp/goods/ice/3441107.html",
+      "thumb": "",
+      "meta": "2026.12.01"
+    },
+    {
+      "kind": "신제품",
+      "emoji": "☕",
+      "brand": "패밀리마트",
+      "title": {
+        "ko": "패밀리마트, 커피 모나카·럼레이즌 샌드아이스 한정 출시",
+        "en": "FamilyMart Launches Limited Coffee Monaka and Rum Raisin Sandwich Ice Cream",
+        "ja": "ファミリーマート、コーヒーもなか・ラムレーズンサンドアイスを限定発売"
+      },
+      "desc": {
+        "ko": "단맛을 줄인 커피 모나카와 럼레이즌 10% 함유 샌드아이스가 겨울 한정으로 판매된다.",
+        "en": "A less-sweet coffee monaka and a sandwich ice cream containing 10% rum raisin are both selling as winter exclusives.",
+        "ja": "甘さを抑えたコーヒーもなかとラム酒10%含有のサンドアイスが冬季限定で販売される。"
+      },
+      "url": "https://gourmet.watch.impress.co.jp/docs/news/2161030.html",
+      "thumb": "",
+      "meta": "2026.12.01"
+    },
+    {
+      "kind": "신제품",
+      "emoji": "🥃",
+      "brand": "하겐다즈",
+      "title": {
+        "ko": "하겐다즈, 럼 함량 높인 겨울 한정 '방순 럼레이즌' 재출시",
+        "en": "Häagen-Dazs Relaunches Winter-Exclusive 'Rich Rum Raisin' With More Rum",
+        "ja": "ハーゲンダッツ、ラム含有量を増やした冬季限定「芳醇ラムレーズン」を再発売"
+      },
+      "desc": {
+        "ko": "럼 비중을 0.7%에서 1.0%로 높인 겨울 시즌 미니컵이 다시 나왔다.",
+        "en": "The winter mini-cup returns with its rum content raised from 0.7% to 1.0%.",
+        "ja": "ラムの比率を0.7%から1.0%に高めた冬季ミニカップが再登場した。"
+      },
+      "url": "https://gourmet.watch.impress.co.jp/docs/news/2149665.html",
+      "thumb": "",
+      "meta": "2026.11.24"
     },
     {
       "kind": "바이럴",
-      "brand": "피노",
-      "title": {
-        "ko": "피노 아몬드맛 단독판, 발매 직후 품절 대란",
-        "en": "Pino's Almond-Only Edition Sells Out Right After Launch",
-        "ja": "ピノのアーモンド味限定版、発売直後に完売騒動"
-      },
-      "desc": {
-        "ko": "피노 50주년 기념으로 아몬드맛만 21개 담은 한정판이 SNS에서 화제를 모으며 발매 다음날 곳곳에서 매진됐다. 그동안 팬들이 요청해온 단일맛 상품화가 현실이 되며 반응이 폭발적이었다.",
-        "en": "A 50th-anniversary edition packing 21 almond-flavor pieces alone went viral on social media and sold out in many stores the day after launch, fulfilling a long-standing fan request for a single-flavor box.",
-        "ja": "ピノ発売50周年を記念し、アーモンド味だけを21個詰めた限定版がSNSで話題を呼び、発売翌日には各地で売り切れが続出した。長年ファンが望んでいた単一フレーバー化が実現し、反応は爆発的だった。"
-      },
-      "url": "https://advertimes.com/20261029/article562336",
-      "thumb": "",
-      "emoji": "🌰",
-      "meta": "11월 9일 발매·SNS 화제"
-    },
-    {
-      "kind": "신제품",
-      "brand": "하겐다즈",
-      "title": {
-        "ko": "하겐다즈, 신규 '케이크바' 시리즈 1호 출시",
-        "en": "Häagen-Dazs Launches First Entry in New 'Cake Bar' Series",
-        "ja": "ハーゲンダッツ、新「ケーキバー」シリーズ第1弾を発売"
-      },
-      "desc": {
-        "ko": "초콜릿 아이스에 럼향 가토 쇼콜라 반죽과 나무딸기 소스를 더한 신규 라인이다. 같은 날 밤과 카시스를 조합한 크리스피 샌드 파르페도 함께 선보였다.",
-        "en": "A new line layering chocolate ice cream with rum-scented gâteau au chocolat crumble and raspberry sauce, launched alongside a chestnut-and-cassis Crispy Sandwich parfait on the same day.",
-        "ja": "チョコレートアイスにラム風味のガトーショコラ生地とラズベリーソースを合わせた新ラインで、同日に栗とカシスを組み合わせたクリスピーサンドパルフェも発売された。"
-      },
-      "url": "https://gourmet.watch.impress.co.jp/docs/news/2153504.html",
-      "thumb": "",
-      "emoji": "🍰",
-      "meta": "11월 3일 발매"
-    },
-    {
-      "kind": "신제품",
-      "brand": "가리가리군",
-      "title": {
-        "ko": "가리코짱, 9년 만에 '더블 몽블랑'으로 컴백",
-        "en": "Garico-chan Returns After Nine Years With 'Double Mont Blanc'",
-        "ja": "ガリコちゃん、9年ぶりに「ダブルモンブラン」で復活"
-      },
-      "desc": {
-        "ko": "가리가리군의 자매 브랜드 가리코짱이 탄생 20주년을 맞아 9년 만의 신제품을 내놓았다. 밀크 아이스에 두 가지 밤 소재를 더한 더블 몽블랑 구성이 특징이다.",
-        "en": "Garigari-kun's sister brand Garico-chan marked its 20th anniversary with its first new product in nine years, featuring milk ice cream paired with two kinds of chestnut ingredients.",
-        "ja": "ガリガリ君の姉妹ブランド「ガリコちゃん」が誕生20周年を迎え、9年ぶりの新作を投入した。ミルクアイスに2種類の栗素材を加えたダブルモンブラン構成が特徴。"
-      },
-      "url": "https://gourmet.watch.impress.co.jp/docs/news/2154449.html",
-      "thumb": "",
-      "emoji": "🌰",
-      "meta": "11월 10일 발매"
-    },
-    {
-      "kind": "신제품",
-      "brand": "배스킨라빈스",
-      "title": {
-        "ko": "배스킨라빈스 재팬, '로열 버터스코치 앤 토피' 출시",
-        "en": "Baskin Robbins Japan Launches 'Royal Butterscotch and Toffee'",
-        "ja": "サーティワン ジャパン、「ロイヤルバタースコッチ&トフィー」発売"
-      },
-      "desc": {
-        "ko": "버터스코치와 토피를 조합한 신메뉴로 11월 1일 전국 매장에서 판매를 시작했다. 가격은 420엔으로 가을·겨울 시즌 메뉴로 자리잡았다.",
-        "en": "A new flavor combining butterscotch and toffee went on sale nationwide on November 1, priced at 420 yen as a fall-winter seasonal item.",
-        "ja": "バタースコッチとトフィーを組み合わせた新作で、11月1日より全国の店舗で販売を開始した。価格は420円で、秋冬シーズンメニューとして定着している。"
-      },
-      "url": "https://macaro-ni.jp/178899",
-      "thumb": "",
-      "emoji": "🍯",
-      "meta": "11월 1일 발매"
-    },
-    {
-      "kind": "뉴스",
-      "brand": "롯데",
-      "title": {
-        "ko": "롯데, 세븐일레븐향 호지차 모나카 신제품 출시",
-        "en": "Lotte Launches Hojicha Monaka Exclusive for 7-Eleven",
-        "ja": "ロッテ、セブン‑イレブン向けほうじ茶最中の新商品を発売"
-      },
-      "desc": {
-        "ko": "생초코로 바닐라 아이스를 통째로 감싼 제품과 우지 호지차 향이 퍼지는 모나카 아이스 2종을 세븐일레븐 한정으로 내놓았다. 11월 17일부터 전국 순차 판매됐다.",
-        "en": "Lotte introduced two 7-Eleven-exclusive items — a vanilla ice cream fully coated in raw chocolate and a monaka wafer ice cream scented with Uji hojicha — rolling out nationwide from November 17.",
-        "ja": "生チョコでバニラアイスを丸ごと包んだ商品と、宇治ほうじ茶の香りが広がる最中アイスの2種をセブン‑イレブン限定で発売した。11月17日より全国で順次販売された。"
-      },
-      "url": "https://gourmet.watch.impress.co.jp/docs/news/2155230.html",
-      "thumb": "",
-      "emoji": "🍡",
-      "meta": "11월 17일 발매"
-    },
-    {
-      "kind": "뉴스",
-      "brand": "모리나가",
-      "title": {
-        "ko": "모리나가 MOW PRIME, '딸기러버즈' 한정판 출시",
-        "en": "Morinaga's MOW PRIME Launches Limited 'Strawberry Lovers' Edition",
-        "ja": "森永MOW PRIME、「ストロベリーラバーズ」限定版を発売"
-      },
-      "desc": {
-        "ko": "딸기 과즙 5%를 사용한 딸기 아이스에 딸기 쿠키 토핑을 더한 한정판이다. 11월 2일부터 230엔대로 판매를 시작했다.",
-        "en": "A limited edition strawberry ice cream using 5% strawberry juice, topped with strawberry cookie pieces, went on sale from November 2 at around 230 yen.",
-        "ja": "いちご果汁5%を使用したいちごアイスにいちごクッキートッピングを加えた限定版。11月2日より230円台で販売を開始した。"
-      },
-      "url": "https://gourmet.watch.impress.co.jp/docs/news/2150399.html",
-      "thumb": "",
       "emoji": "🍓",
-      "meta": "11월 2일 발매"
+      "brand": "",
+      "title": {
+        "ko": "한국발 '3D 프루트 아이스', 포토제닉 비주얼로 일본서 확산",
+        "en": "Korea's '3D Fruit Ice' Spreads in Japan for Its Photogenic Look",
+        "ja": "韓国発「3Dフルーツアイス」、フォトジェニックな見た目で日本に拡散"
+      },
+      "desc": {
+        "ko": "입체적인 과일 모양 아이스가 SNS 인증샷 트렌드로 번지고 있다.",
+        "en": "The three-dimensional, fruit-shaped ice cream is spreading as an Instagram-worthy photo trend.",
+        "ja": "立体的な果物形のアイスがSNSの映え写真トレンドとして広がっている。"
+      },
+      "url": "https://macaro-ni.jp/173637?page=2",
+      "thumb": "",
+      "meta": "2026.12.02 (근사)"
+    },
+    {
+      "kind": "SNS",
+      "emoji": "🍟",
+      "brand": "",
+      "title": {
+        "ko": "바닐라 아이스에 튀김부스러기 올린 '텐카스 아이스' 레시피 화제",
+        "en": "'Tenkasu Ice' — Vanilla Ice Cream Topped With Tempura Crumbs — Goes Viral",
+        "ja": "バニラアイスに天かすを乗せる「天かすアイス」レシピが話題"
+      },
+      "desc": {
+        "ko": "오타후쿠소스가 소개한 조합이 바삭한 식감으로 SNS에서 꾸준히 공유되고 있다.",
+        "en": "The combo, introduced by Otafuku Sauce, keeps getting shared on social media for its crunchy texture.",
+        "ja": "オタフクソースが紹介した組み合わせが、サクサクとした食感でSNSで継続的にシェアされている。"
+      },
+      "url": "https://dime.jp/genre/2111006/",
+      "thumb": "",
+      "meta": "2026.12.03 (근사)"
     }
   ]
 };
@@ -780,101 +810,85 @@
   "kr": [
     [
       1,
-      "SPC 배스킨라빈스, '헌터'와 협업한 크리스마스 굿즈 2종 공개",
-      "https://www.hankyung.com/article/202511278777P"
+      "SPC 배스킨라빈스, 12월 이달의 맛으로 '길리안 헤이즐넛 프랄린' 공개 — 스페셜타임스",
+      "https://www.specialtimes.co.kr/news/articleView.html?idxno=491829"
     ],
     [
       2,
-      "배스킨라빈스 '홀리데이 판타지' 크리스마스 캠페인 공개",
-      "https://www.hankyung.com/article/202511242091g"
+      "배스킨라빈스, 길리안 협업 12월 신제품 출시…이달의 맛은 '헤이즐넛 프랄린' — 국제뉴스",
+      "https://www.gukjenews.com/news/articleView.html?idxno=3767685"
     ],
     [
       3,
-      "배스킨라빈스 11월 이달의 맛 '골든 프랄린 버터'",
-      "https://www.insight.co.kr/news/526815"
+      "동아오츠카·빙그레, 주요 제품 가격 조정…바나나맛우유·메로나는 제외 — 이코노미스트",
+      "https://economist.co.kr/article/view/ecn202612010044"
     ],
     [
       4,
-      "투게더 저어 먹으면 젤라또 된다?...빙그레에 물어봤다",
-      "https://www.insight.co.kr/news/512405"
-    ],
-    [
-      5,
-      "벤슨, 크리스마스 신제품 케이크 공개",
-      "https://www.insight.co.kr/news/530434"
+      "올 여름 SNS 강타했던 아이스크림 레시피, 결국 제품으로 나왔다고? '순후추콘' — careet.net",
+      "https://www.careet.net/953"
     ]
   ],
   "us": [
     [
       1,
-      "Baskin-Robbins debuts the Dubai Chocolate Collection and brings back Turkey Cake",
-      "https://stories.inspirebrands.com/baskin-robbins-debuts-the-dubai-chocolate-collection-and-brings-back-turkey-cake/"
+      "Baskin-Robbins Unveils New Dessert Table Collection — QSR Magazine",
+      "https://www.qsrmagazine.com/uncategorized/baskin-robbins-unveils-new-dessert-table-collection/"
     ],
     [
       2,
-      "Baskin Robbins taps viral Dubai chocolate trend with limited-time menu",
-      "https://www.qsrmagazine.com/news/baskin-robbins-taps-viral-dubai-chocolate-trend-with-limited-time-menu/"
+      "Dairy Queen Debuts Frosted Sugar Cookie Blizzard, Brings Back Minty Favorite — Fox Business",
+      "https://foxbusiness.com/lifestyle/dairy-queen-debuts-frosted-sugar-cookie-blizzard-brings-back-minty-favorite"
     ],
     [
       3,
-      "Jeni's Splendid Ice Creams unveils new seasonal holiday flavour",
-      "https://www.foodbev.com/news/jeni-s-splendid-ice-creams-unveils-new-seasonal-holiday-flavour"
+      "Magnum's Ice Cream Croissant Hack Goes Viral — The Grocer",
+      "https://www.thegrocer.co.uk/news/magnums-ice-cream-croissant-hack-goes-viral/722941.article"
     ],
     [
       4,
-      "FatBoy Ice Cream launches limited-edition peppermint and gingerbread sandwiches",
-      "https://www.foodbev.com/news/fatboy-ice-cream-launches-limited-edition-peppermint-and-gingerbread-sandwiches"
+      "Ben & Jerry's Unveils Honey Graham Latte as Limited-Batch Innovation — FoodBev",
+      "https://www.foodbev.com/news/ben-jerry-s-unveils-honey-graham-latte-as-limited-batch-innovation"
     ],
     [
       5,
-      "Dairy Queen Is Releasing a New Holiday Blizzard—Plus Bringing Back a Fan Favorite",
-      "https://www.aol.com/articles/dairy-queen-releasing-holiday-blizzard-220000572.html"
-    ],
-    [
-      6,
-      "People Are Dipping Their Ice Cream in Salted Butter, and It Looks Amazing",
-      "https://www.aol.com/lifestyle/people-dipping-ice-cream-salted-151610361.html"
+      "Cold Stone Creamery Holiday Flavors — AOL",
+      "https://www.aol.com/articles/cold-stone-creamery-holiday-flavors-212130940.html"
     ]
   ],
   "jp": [
     [
       1,
-      "세븐일레븐 한정 하겐다즈 말차 쇼콜라 타르트",
-      "https://report.iko-yo.net/articles/35783"
+      "12月のコンビニアイス新作(セブン・ファミマ) — Fashion Press",
+      "https://www.fashion-press.net/news/59248"
     ],
     [
       2,
-      "피노 아몬드맛 품절 대란 전말",
-      "https://advertimes.com/20261029/article562336"
+      "セブン‑イレブン冬スイーツ6品、12月1日から順次発売 — ベストカレンダー",
+      "https://bestcalendar.jp/press/168441"
     ],
     [
       3,
-      "하겐다즈 신규 케이크바 시리즈",
-      "https://gourmet.watch.impress.co.jp/docs/news/2153504.html"
+      "ファミリーマート限定・数量限定アイス(濃密ガトーショコラ等) — impress Watch",
+      "https://gourmet.watch.impress.co.jp/docs/news/2161030.html"
     ],
     [
       4,
-      "가리코짱 더블 몽블랑 신제품",
-      "https://gourmet.watch.impress.co.jp/docs/news/2154449.html"
+      "ハーゲンダッツ ミニカップ 芳醇ラムレーズン — impress Watch",
+      "https://gourmet.watch.impress.co.jp/docs/news/2149665.html"
     ],
     [
       5,
-      "배스킨라빈스 로열 버터스코치 앤 토피",
-      "https://macaro-ni.jp/178899"
-    ],
-    [
-      6,
-      "롯데 호지차 모나카 신제품",
-      "https://gourmet.watch.impress.co.jp/docs/news/2155230.html"
-    ],
-    [
-      7,
-      "모리나가 MOW PRIME 딸기러버즈",
-      "https://gourmet.watch.impress.co.jp/docs/news/2150399.html"
+      "アイスの話題・SNSバズ記事まとめ — DIME",
+      "https://dime.jp/genre/2111006/"
     ]
   ]
 };
   var pastReports = [
+  {
+    "date": "2026-11-29",
+    "label": "2026.11.29"
+  },
   {
     "date": "2026-11-22",
     "label": "2026.11.22"
@@ -918,142 +932,134 @@
   {
     "date": "2026-09-13",
     "label": "2026.09.13"
-  },
-  {
-    "date": "2026-09-06",
-    "label": "2026.09.06"
   }
 ];
   var brands = {
   "세븐일레븐": {
-    "count": 1,
-    "newCount": 1,
-    "timeline": [
-      {
-        "date": "2026-11-24",
-        "title": {
-          "ko": "세븐일레븐 한정 하겐다즈 '말차 쇼콜라 타르트' 출시",
-          "en": "Häagen-Dazs x 7-Eleven 'Matcha Chocolat Tart' Launches as Exclusive",
-          "ja": "セブン‑イレブン限定ハーゲンダッツ「抹茶ショコラタルト」発売"
-        },
-        "desc": {
-          "ko": "하겐다즈와 세븐일레븐이 공동 개발한 겨울 한정판으로, 말차 아이스에 하트 무늬를 새긴 것이 특징이다. 가격은 475엔(세금 포함)이며 11월 24일부터 순차 판매된다.",
-          "en": "A winter-exclusive item co-developed by Häagen-Dazs and 7-Eleven, featuring a heart pattern pressed into matcha ice cream. It is priced at 475 yen (tax included) and rolled out in stages starting November 24.",
-          "ja": "ハーゲンダッツとセブン‑イレブンが共同開発した冬季限定品で、抹茶アイスにハート柄を施したのが特徴。価格は475円(税込)で11月24日より順次発売される。"
-        }
-      }
-    ],
-    "priceLog": [
-      {
-        "date": "2026-11-24",
-        "note": {
-          "ko": "하겐다즈 x 세븐일레븐 '말차 쇼콜라 타르트'가 475엔(세금 포함)으로 책정됐다.",
-          "en": "The Häagen-Dazs x 7-Eleven 'Matcha Chocolat Tart' was priced at 475 yen (tax included).",
-          "ja": "ハーゲンダッツ×セブン‑イレブン「抹茶ショコラタルト」は475円(税込)で設定された。"
-        },
-        "tag": "note"
-      }
-    ],
-    "news": [],
-    "trend": {
-      "kind": "down",
-      "text": "▼ -2"
-    }
-  },
-  "배스킨라빈스": {
-    "count": 6,
+    "count": 4,
     "newCount": 4,
     "timeline": [
       {
-        "date": "2026-11-24",
+        "date": "2026-12-08",
         "title": {
-          "ko": "배스킨라빈스, 크리스마스 '홀리데이 판타지' 케이크 공개",
-          "en": "Baskin Robbins Reveals Christmas 'Holiday Fantasy' Cake Lineup",
-          "ja": "バスキン・ロビンス、クリスマス「ホリデーファンタジー」ケーキを発表"
+          "ko": "세븐일레븐, 화이트초코 마카롱·초코프레첼 아이스 잇달아 공개",
+          "en": "7-Eleven Rolls Out White-Chocolate Macaron and Choco-Pretzel Ice Creams",
+          "ja": "セブン‑イレブン、ホワイトチョコマカロン・チョコプレッツェルアイスを相次ぎ発表"
         },
         "desc": {
-          "ko": "워크샵 by 배스킨라빈스에서 2026 크리스마스 캠페인 '홀리데이 판타지' 케이크 라인업을 선보였다.",
-          "en": "The brand showcased its 2026 Christmas campaign 'Holiday Fantasy' cake lineup at its Workshop by Baskin Robbins event.",
-          "ja": "「Workshop by バスキン・ロビンス」で2026年クリスマスキャンペーン「ホリデーファンタジー」のケーキラインナップを披露した。"
+          "ko": "298엔대 마카롱형과 짠단맛 초코프레첼 아이스가 12월 8일부터 순차 출시된다.",
+          "en": "A roughly 298-yen macaron-shaped item and a sweet-and-salty chocolate-pretzel ice cream launch in stages from December 8.",
+          "ja": "298円台のマカロン形と甘辛いチョコプレッツェルアイスが12月8日から順次発売される。"
         }
       },
       {
-        "date": "2026-11-01",
+        "date": "2026-12-01",
         "title": {
-          "ko": "배스킨라빈스, 11월 이달의 맛 '골든 프랄린 버터' 공개",
-          "en": "Baskin Robbins Unveils November Flavor 'Golden Praline Butter'",
-          "ja": "バスキン・ロビンス、11月の月間フレーバー「ゴールデンプラリンバター」発表"
+          "ko": "세븐일레븐, 야식 전문점과 협업한 초코쿠키·딸기 아이스 출시",
+          "en": "7-Eleven Launches Chocolate-Cookie and Strawberry Ice Creams With Late-Night Parfait Specialist",
+          "ja": "セブン‑イレブン、夜食パフェ専門店とコラボしたチョコクッキー・いちごアイスを発売"
         },
         "desc": {
-          "ko": "프랑스 이즈니 생메르 버터를 베이스로 프랄린 슈가 리본을 더한 프리미엄 아이스크림으로, 봉주르 빌리지 콘셉트의 언텁쇼에서 소개됐다.",
-          "en": "A premium ice cream built on French Isigny Sainte-Mère butter with a praline sugar ribbon, unveiled at a 'Bonjour Village'-themed tasting event.",
-          "ja": "フランス産イズニー・サント・メールバターをベースにプラリンシュガーリボンを加えたプレミアムアイスで、「ボンジュールヴィレッジ」コンセプトの試食会で披露された。"
+          "ko": "'21시에 아이스'와 손잡은 428엔대 협업 아이스 2종이 12월 1일 전국에 풀렸다.",
+          "en": "Two collaboration ice creams around 428 yen, made with late-night parfait chain '21-ji ni Ice,' rolled out nationwide on December 1.",
+          "ja": "「21時にアイス」とコラボした428円台のアイス2種が12月1日に全国発売された。"
         }
       },
       {
-        "date": "2026-11-01",
+        "date": "2026-12-01",
         "title": {
-          "ko": "배스킨라빈스, 11월 이달의 맛 '두바이초콜릿 피스타치오' 출시",
-          "en": "Baskin Robbins Launches November Flavor 'Dubai Chocolate Pistachio'",
-          "ja": "バスキン・ロビンス、11月の月間フレーバー「ドバイチョコ・ピスタチオ」発売"
+          "ko": "세븐일레븐, 한입 크기 겨울 디저트 '미니 가마쿠라' 출시",
+          "en": "7-Eleven Launches Bite-Sized Winter Dessert 'Mini Kamakura'",
+          "ja": "セブン‑イレブン、ひとくちサイズの冬デザート「ミニ鎌倉」を発売"
         },
         "desc": {
-          "ko": "피스타치오와 초콜릿 아이스크림에 피스타치오 조각과 초콜릿 크런치를 더한 신메뉴로, 두바이초콜릿 열풍을 반영한 선데·쉐이크도 함께 나왔다.",
-          "en": "A pistachio-and-chocolate ice cream studded with pistachio pieces and chocolate crunch, launched alongside matching sundaes and shakes inspired by the viral Dubai chocolate trend.",
-          "ja": "ピスタチオとチョコレートのアイスにピスタチオの粒とチョコクランチを加えた新商品で、バイラルな「ドバイチョコ」トレンドを反映したサンデー・シェイクも同時発売された。"
+          "ko": "480엔짜리 식사대용 미니 디저트 아이스가 12월 1일부터 전국 판매됐다.",
+          "en": "A 480-yen meal-replacement mini dessert ice cream went on sale nationwide starting December 1.",
+          "ja": "480円の食事代わりミニデザートアイスが12月1日から全国で販売された。"
         }
       },
       {
-        "date": "2026-11-01",
+        "date": "2026-12-01",
         "title": {
-          "ko": "배스킨라빈스 재팬, '로열 버터스코치 앤 토피' 출시",
-          "en": "Baskin Robbins Japan Launches 'Royal Butterscotch and Toffee'",
-          "ja": "サーティワン ジャパン、「ロイヤルバタースコッチ&トフィー」発売"
+          "ko": "세븐일레븐, 모리나가 샤인머스캣 아이스박스 2+1 행사 진행",
+          "en": "7-Eleven Runs 2+1 Deal on Morinaga Shine Muscat Ice Box",
+          "ja": "セブン‑イレブン、森永シャインマスカットアイスボックス2+1キャンペーン"
         },
         "desc": {
-          "ko": "버터스코치와 토피를 조합한 신메뉴로 11월 1일 전국 매장에서 판매를 시작했다. 가격은 420엔으로 가을·겨울 시즌 메뉴로 자리잡았다.",
-          "en": "A new flavor combining butterscotch and toffee went on sale nationwide on November 1, priced at 420 yen as a fall-winter seasonal item.",
-          "ja": "バタースコッチとトフィーを組み合わせた新作で、11月1日より全国の店舗で販売を開始した。価格は420円で、秋冬シーズンメニューとして定着している。"
+          "ko": "샤인머스캣 맛 수입 아이스크림이 겨울 시즌 2+1 행사 상품으로 등록됐다.",
+          "en": "An imported shine-muscat-flavored ice cream was listed as a winter 2+1 promotional item.",
+          "ja": "シャインマスカット味の輸入アイスが冬季2+1キャンペーン商品として登録された。"
         }
       }
     ],
     "priceLog": [],
-    "news": [
-      {
-        "title": {
-          "ko": "배스킨라빈스, 英 헌터와 협업한 크리스마스 겨울 굿즈 공개",
-          "en": "Baskin Robbins Launches Christmas Winter Goods With UK's Hunter",
-          "ja": "バスキン・ロビンス、英ハンターとのコラボクリスマス冬グッズを公開"
-        },
-        "meta": "2026.11.27"
-      },
-      {
-        "title": {
-          "ko": "배스킨라빈스, 바이럴 두바이초콜릿 트렌드를 마케팅에 활용",
-          "en": "Baskin Robbins Leverages Viral Dubai Chocolate Trend in Marketing",
-          "ja": "バスキン・ロビンス、バイラルなドバイチョコトレンドをマーケティングに活用"
-        },
-        "meta": "업계 보도"
-      }
-    ],
+    "news": [],
     "trend": {
       "kind": "up",
-      "text": "▲ +2"
+      "text": "▲ +3"
+    }
+  },
+  "배스킨라빈스": {
+    "count": 2,
+    "newCount": 2,
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": {
+          "ko": "배스킨라빈스, 홀리데이 '디저트 테이블' 컬렉션으로 연말 시즌 공략",
+          "en": "Baskin Robbins Courts the Holidays With Its 'Dessert Table' Collection",
+          "ja": "バスキン・ロビンス、ホリデー「デザートテーブル」コレクションで年末商戦"
+        },
+        "desc": {
+          "ko": "스파이스케이크·호박파이·슈가쿠키 아이스크림과 선데·쉐이크로 구성된 홀리데이 한정 라인업을 11월부터 12월까지 선보이고 있다.",
+          "en": "A holiday-exclusive lineup of spice cake, pumpkin pie, and sugar cookie ice creams plus matching sundaes and shakes runs from November into December.",
+          "ja": "スパイスケーキ・パンプキンパイ・シュガークッキーアイスとサンデー・シェイクで構成されたホリデー限定ラインナップを11月から12月まで展開中だ。"
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "title": {
+          "ko": "배스킨라빈스, 길리안과 협업한 12월 이달의 맛 '헤이즐넛 프랄린' 출시",
+          "en": "Baskin Robbins Launches December Flavor 'Hazelnut Praline' With Guylian",
+          "ja": "バスキン・ロビンス、ジリアンとコラボした12月の月間フレーバー「ヘーゼルナッツプラリネ」発売"
+        },
+        "desc": {
+          "ko": "벨기에 초콜릿 브랜드 길리안과 손잡고 헤이즐넛 프랄린 초콜릿 아이스크림에 초코퍼지 리본을 더했으며, 케이크·쉐이크·마카롱 2종도 함께 선보였다.",
+          "en": "Made with Belgian chocolate brand Guylian, this hazelnut praline chocolate ice cream is finished with a chocolate fudge ribbon, alongside a matching cake, shake, and two macaron ice creams.",
+          "ja": "ベルギーのチョコブランド「ジリアン」とコラボし、ヘーゼルナッツプラリネチョコアイスにチョコファッジリボンを添えた。ケーキ・シェイク・マカロンアイス2種も同時展開する。"
+        }
+      }
+    ],
+    "priceLog": [],
+    "news": [],
+    "trend": {
+      "kind": "down",
+      "text": "▼ -4"
     }
   },
   "빙그레": {
     "count": 1,
     "newCount": 0,
     "timeline": [],
-    "priceLog": [],
+    "priceLog": [
+      {
+        "date": "2026-12-01",
+        "note": {
+          "ko": "빙그레가 요플레·투게더 등 일부 유제품 출고가를 12월 1일부로 올렸지만, 바나나맛우유·메로나 등 대표 아이스크림은 인상 대상에서 제외됐다.",
+          "en": "Binggrae raised wholesale prices on some dairy items like Yoplait and Together from December 1, but flagship ice creams such as Banana Flavored Milk and Melona were exempt.",
+          "ja": "ビングレがヨプレ・トゥゲザーなど一部乳製品の出荷価格を12月1日から上げたが、バナナ味牛乳・メロナなど代表的なアイスは対象外となった。"
+        },
+        "tag": "note"
+      }
+    ],
     "news": [
       {
         "title": {
-          "ko": "투게더를 저어 먹는 '젤라또 챌린지' SNS서 확산",
-          "en": "'Gelato Challenge' of Stirring Together Ice Cream Spreads on Social Media",
-          "ja": "「トゥゲザー」をかき混ぜる「ジェラートチャレンジ」がSNSで拡散"
+          "ko": "빙그레, 요플레·투게더 등 가격 조정…막대·콘 아이스크림은 제외",
+          "en": "Binggrae Adjusts Prices on Yoplait, Together, but Spares Stick and Cone Ice Creams",
+          "ja": "ビングレ、ヨプレ・トゥゲザーなど価格調整…棒・コーン型アイスは対象外"
         },
-        "meta": "SNS 화제"
+        "meta": "2026.12.01"
       }
     ],
     "trend": {
@@ -1063,12 +1069,14 @@
   }
 };
   var brandLogos = {
+  "세븐일레븐": "assets/brand-logos/7-eleven.svg",
+  "GS25": "assets/brand-logos/gs25.svg",
   "배스킨라빈스": "assets/brand-logos/baskin-robbins.svg",
   "빙그레": "assets/brand-logos/binggrae.png",
+  "CU": "assets/brand-logos/cu.png",
   "Dairy Queen": "assets/brand-logos/dairy-queen.svg",
-  "세븐일레븐": "assets/brand-logos/7-eleven.svg",
-  "하겐다즈": "assets/brand-logos/haagen-dazs.svg",
-  "롯데": "assets/brand-logos/lotte-wellfood.jpg"
+  "패밀리마트": "assets/brand-logos/familymart.svg",
+  "하겐다즈": "assets/brand-logos/haagen-dazs.svg"
 };
 
   var root = document.documentElement;
@@ -1455,5 +1463,3 @@
   route();
 })();
 </script>
-</body>
-</html>
